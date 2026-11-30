@@ -1,0 +1,69 @@
+{
+  "origin": "https://opticiansnearme.pages.dev",
+  "siteName": "Optical Shops Near Me",
+  "slug": "eyewear-and-optician-visit-guide",
+  "categoryLabel": "optical shop",
+  "kicker": "Eyewear and vision services",
+  "title": "Choosing an Optical Shop: Eye Tests, Lens Types, Frame Fit and Aftercare",
+  "description": "Prepare for an optical shop visit with practical checks for eye-test services, prescription details, lens options, frame fit, warranties and aftercare.",
+  "intro": "An optical shop can help with eyewear selection and, where offered, vision testing or prescription fulfilment. Services vary between shops. Confirm whether the location provides an eye examination, dispensing only, contact lenses or repairs, and use a qualified eye-care professional for clinical questions.",
+  "guideCardTitle": "Optical shop guide: eye tests, lenses and frame fit",
+  "guideCardDescription": "Compare services and prepare questions about prescriptions, lens options, fit and aftercare.",
+  "sections": [
+    {
+      "heading": "Know which service you need",
+      "body": "An eye examination, prescription update, spectacle fitting, contact-lens fitting and frame repair are different services. Check who performs the eye test and what qualifications apply. If you have sudden vision changes, eye pain, injury or other urgent symptoms, seek appropriate medical care instead of treating a retail eyewear visit as a substitute.",
+      "points": [
+        "Ask whether the location offers an examination or only sells eyewear.",
+        "Confirm the name and qualifications of the eye-care professional.",
+        "Bring your current prescription and previous glasses if available.",
+        "Ask how the shop handles follow-up adjustments."
+      ]
+    },
+    {
+      "heading": "Compare lens options using your prescription",
+      "body": "Lens choice may involve material, thickness, coatings, progressive or single-vision design, tint and usage. The correct option depends on the prescription, frame dimensions, work and daily activities. Ask for an itemised explanation of the lens specification and what is included in the quoted price; do not change a prescribed power based on sales advice.",
+      "points": [
+        "Check that the written prescription details match the order.",
+        "Ask about scratch, anti-reflective and UV features where relevant.",
+        "Confirm the lens index and design before paying.",
+        "Request a written order and warranty conditions."
+      ]
+    },
+    {
+      "heading": "Check frame fit and aftercare",
+      "body": "A well-fitted frame should sit securely without painful pressure or slipping. The bridge, temple length and lens position matter. Try the frame while moving naturally and ask whether adjustment is included. Keep the invoice and case, and return for professional adjustment if the frame becomes loose or uncomfortable.",
+      "points": [
+        "Check nose-pad comfort and temple pressure.",
+        "Confirm the frame size and return or exchange policy.",
+        "Ask how cleaning and adjustment should be done.",
+        "Keep the prescription and lens-order details for future replacements."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does every optical shop provide eye tests?",
+      "a": "No. Some shops focus on dispensing eyewear or repairs, while others provide examinations through an eye-care professional. Confirm the service and professional qualification before booking."
+    },
+    {
+      "q": "Should I change my prescription because a new lens feels different?",
+      "a": "Do not change a prescribed power based on retail advice alone. Contact the eye-care professional who performed the examination if the lenses feel wrong or your vision is uncomfortable."
+    },
+    {
+      "q": "What should I compare when buying lenses?",
+      "a": "Compare the lens design, material, index, coatings, written prescription, fitting and warranty. Ask for an itemised quote rather than relying on a single 'premium lens' label."
+    },
+    {
+      "q": "Can an optical shop repair a bent frame?",
+      "a": "Many shops can make minor adjustments or repairs, but options depend on frame material and damage. Ask whether repair is safe and what it may cost before authorising work."
+    }
+  ],
+  "sources": [
+    {
+      "label": "National Programme for Control of Blindness and Visual Impairment",
+      "url": "https://npcbvi.mohfw.gov.in/",
+      "note": "Government vision-care programme information."
+    }
+  ]
+}
