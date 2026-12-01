@@ -65,5 +65,66 @@
       "url": "https://npcbvi.mohfw.gov.in/",
       "note": "Government vision-care programme information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "optician-eye-test-lens-options-and-frame-fit-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "optical shop",
+      "title": "Choosing an Optician: Eye-Test Records, Lens Options and Frame Fit",
+      "description": "A practical guide to selecting an optician, checking prescriptions, comparing lens options and ensuring a comfortable, correctly fitted frame.",
+      "intro": "An optician listing helps you find a nearby eyewear provider, but it does not confirm the qualifications of the person conducting an eye examination or the suitability of a lens. Ask who will perform the test, keep your prescription and understand the product and adjustment terms.",
+      "sections": [
+        {
+          "heading": "Check who conducts the eye examination",
+          "body": "Ask whether the service is an eye examination, a prescription check or a frame-fitting consultation. Confirm the professional's relevant qualifications and whether a medical eye concern needs assessment by an ophthalmologist. Sudden vision loss, severe eye pain or injury requires urgent medical attention rather than a routine optical appointment.",
+          "points": [
+            "Ask who will perform the examination and their qualifications.",
+            "Keep a copy of your prescription and test details.",
+            "Seek urgent medical care for sudden vision loss, severe pain or injury."
+          ]
+        },
+        {
+          "heading": "Compare lens and frame specifications",
+          "body": "Lens materials, coatings, index, tint and design affect price and use. Ask for a written specification and total cost, and check that the prescription details match the order. Choose a frame that fits comfortably without pressure and suits the intended activity, not only its appearance.",
+          "points": [
+            "Ask for lens material, coating and warranty details in writing.",
+            "Check prescription values before approving the order.",
+            "Try the frame for comfort, fit and intended use."
+          ]
+        },
+        {
+          "heading": "Confirm adjustment, delivery and aftercare",
+          "body": "Ask when the glasses will be ready and whether fitting adjustments are included. Review return, remake and warranty conditions before payment. At collection, check comfort and clarity and return to the optician if the frame needs adjustment or the lenses do not match the written order.",
+          "points": [
+            "Confirm delivery time and adjustment policy.",
+            "Read remake, return and warranty conditions.",
+            "Compare the finished glasses with the prescription and invoice."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can an optician shop listing confirm that an eye test is available?",
+          "a": "No. Services and staff availability vary. Contact the shop to confirm who conducts the test and what service is offered."
+        },
+        {
+          "q": "Should I keep a copy of my eye prescription?",
+          "a": "Yes. Keep the prescription and lens specification so you can compare orders and discuss changes with a qualified eye-care professional."
+        },
+        {
+          "q": "When should I seek urgent eye care instead of visiting an optician?",
+          "a": "Sudden vision loss, severe eye pain or eye injury needs urgent medical assessment, not a routine eyewear appointment."
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Programme for Control of Blindness and Visual Impairment",
+          "url": "https://npcbvi.mohfw.gov.in/",
+          "note": "Government vision-care programme information."
+        }
+      ]
+    }
   ]
 }
